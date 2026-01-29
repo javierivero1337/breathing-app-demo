@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>breeeathe - Find Your Rhythm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <!-- Section 1: Hero Section -->
+        <section id="hero" class="hero-section">
+            <img src="logo.svg" alt="Breathing App Logo" class="hero-logo">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="hero-video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-content">
+                <h1>Breathe Better, <i style="color: var(--accent-color);">Live</i> Better</h1>
+                <p class="tagline">Master your breath with personalized rhythms and guided exercises.</p>
+                <a href="#features" class="cta-button">Get Started</a>
+            </div>
+        </section>
+
+        <!-- Section 2: Features Section -->
+        <section id="features" class="feature-steps-section">
+            <div class="container full-height-container">
+                <div class="feature-steps-grid">
+                    <!-- Left Column: Content -->
+                    <div class="feature-content-side">
+                        <span class="section-label">THE PROCESS</span>
+                        <h2 class="feature-steps-title">
+                            Find your <span class="italic-text">rhythm</span>, <br>
+                            master your <span class="italic-text">breath</span>.
+                        </h2>
+                        
+                        <div class="feature-steps-list">
+                            <div class="feature-step-item" data-step="0">
+                                <div class="step-indicator">01</div>
+                                <div class="step-content">
+                                    <h3>Learn the Basics</h3>
+                                    <p>Start your breathing journey by learning the fundamentals of mindful breathing.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-step-item" data-step="1">
+                                <div class="step-indicator">02</div>
+                                <div class="step-content">
+                                    <h3>Choose Your Rhythm</h3>
+                                    <p>Select from preset patterns or customize your own breathing rhythm.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-step-item" data-step="2">
+                                <div class="step-indicator">03</div>
+                                <div class="step-content">
+                                    <h3>Practice Daily</h3>
+                                    <p>Build a consistent practice with guided sessions and track your progress.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column: Visuals -->
+                    <div class="feature-visual-side">
+                        <div class="feature-steps-image-container">
+                            <div class="feature-step-image active" data-step="0">
+                                <video autoplay muted loop playsinline>
+                                    <source src="feature1.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="feature-step-image" data-step="1">
+                                <video autoplay muted loop playsinline>
+                                    <source src="feature2.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="feature-step-image" data-step="2">
+                                <video autoplay muted loop playsinline>
+                                    <source src="feature3.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                        
+                        <div class="visual-footer">
+                            <span class="visual-caption" id="visual-caption">The Basics</span>
+                            <span class="visual-counter" id="visual-counter">01 / 03</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Philosophy Section -->
+        <section id="philosophy" class="philosophy-section">
+            <div class="container philosophy-grid">
+                <div class="philosophy-label-col">
+                    <span class="section-label">Our Philosophy</span>
+                </div>
+                <div class="philosophy-content-col">
+                    <h2 class="philosophy-display-text">
+                        Turns out the perfect breath <span class="italic-text">does exist</span>.
+                    </h2>
+                    <div class="philosophy-body">
+                        <p>Ancient whispers and sacred chants share a hidden rhythm: 5.5 seconds in, 5.5 seconds out. In this spooky symmetry, the heart and mind align in perfect coherence.</p>
+                        <p>It is here that the body heals and the soul finds rest, proving that within the simple act of breathing lies the power of profound restoration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="copyright">&copy; 2026 All Rights Reserved</p>
+                <nav class="footer-nav">
+                    <a href="mailto:momillo@protonmail.com">Contact</a>
+                    <a href="https://javierivero.com" target="_blank">About</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
